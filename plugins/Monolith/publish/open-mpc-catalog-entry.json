@@ -1,0 +1,11 @@
+{
+  "id": "monolith",
+  "name": "Monolith",
+  "author": "Gonzi Audio",
+  "repo": "gonziWeb/gonzi-audio-mpc-plugins",
+  "kind": "effect",
+  "license": "GPL-3.0-or-later",
+  "summary": "Guitar and bass multi-effect: 8 blocks, 103 models (10 circuit simulations), NAM captures, IRs, tuner.",
+  "tags": ["guitar", "bass", "amp", "multi-effect", "nam"],
+  "screenshot": "https://raw.githubusercontent.com/gonziWeb/gonzi-audio-mpc-plugins/main/plugins/Monolith/publish/monolith-1280x628.png"
+}

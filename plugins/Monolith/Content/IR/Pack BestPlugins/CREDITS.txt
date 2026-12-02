@@ -1,0 +1,30 @@
+BestPlugins Mega Pack 2 - guitar cabinet impulse responses
+Copyright (C) 2013 David Fau Casquel. GNU GPL version 2 or (at your option) any later version: see
+LICENSE-GPL2-or-later.txt. Taken unchanged from the Guitarix project (github.com/brummer10/guitarix,
+trunk/IR/BestPlugins_Amps); only the file names changed (this folder sorts after the Gonzi IRs so that
+the built-in programs, which use the first IR in the list, keep "Gonzi 112 Open"). Monolith as a whole is GPL-3.0.
+
+The files are named by tone, darkest first. The original file names (which name the amplifiers the
+captures were made with; those names are their owners' trademarks and are used here only to describe
+the source, with no endorsement implied):
+
+BP Dark 1.wav     Splawn Nitro.wav                          centroid 2288 Hz
+BP Dark 2.wav     Marshall MG 15.wav                        centroid 2451 Hz
+BP Dark 3.wav     MakosampCustomHatred.wav                  centroid 2473 Hz
+BP Warm 1.wav     Engl Special Edition.wav                  centroid 2495 Hz
+BP Warm 2.wav     Splawn Quick Rod.wav                      centroid 2503 Hz
+BP Warm 3.wav     DV Mark Triple 6.wav                      centroid 2552 Hz
+BP Warm 4.wav     Blackat Leon S7.wav                       centroid 2599 Hz
+BP Round 1.wav    Engl Retro Tube.wav                       centroid 2623 Hz
+BP Round 2.wav    EVH 5150 III.wav                          centroid 2685 Hz
+BP Round 3.wav    Fortin Natas.wav                          centroid 2687 Hz
+BP Mid 1.wav      Laney ironheart.wav                       centroid 2742 Hz
+BP Mid 2.wav      Cicognani Imperivm Luxury.wav             centroid 2781 Hz
+BP Mid 3.wav      Taurus Stomphead.wav                      centroid 2793 Hz
+BP Crisp 1.wav    Peavey Vypyr 15.wav                       centroid 2797 Hz
+BP Crisp 2.wav    Randall Satan.wav                         centroid 2891 Hz
+BP Crisp 3.wav    Kaos Sludge 15.wav                        centroid 2899 Hz
+BP Bright 1.wav   Mesa Boogie Mark V.wav                    centroid 3026 Hz
+BP Bright 2.wav   Krank Krankenstein.wav                    centroid 3151 Hz
+BP Bright 3.wav   Randall thrasher.wav                      centroid 3160 Hz
+BP Fizz 1.wav     Marshall JMP 2203  Jose Arredondo mod.wav  centroid 3184 Hz

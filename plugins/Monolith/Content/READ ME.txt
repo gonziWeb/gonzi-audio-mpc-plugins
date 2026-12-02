@@ -1,0 +1,9 @@
+Monolith - your files (optional)
+
+Monolith 1.4 has 86 built-in models of pedals, amps and cabinets and 20 free cabinet IRs (IR/Pack BestPlugins):
+you need no files to play. Monolith is free software (GPL-3.0): see the Licences folder.
+
+To use your own Neural Amp Modeler captures (.nam) and cabinet impulse responses (.wav), from TONE3000 for example:
+copy amp captures into the NAM folder, pedal captures into NAM/Pedals, impulse responses into the IR folder,
+then choose a NAM Amp, NAM Pedal or IR block. Sub-folders are fine. Reload the project on the MPC after adding files.
+Use A2 captures (or nano / feather sizes): standard captures are too heavy for the MPC.
