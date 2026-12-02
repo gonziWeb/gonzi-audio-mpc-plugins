@@ -546,16 +546,20 @@ for and heard.
 share the plugin, share its complete source under the same licence too: each release zip carries
 `Monolith-<version>-source.zip`.
 
-Monolith includes the work of others:
+Monolith stands on the work of others, with thanks:
 
-- **BYOD** by Chowdhury DSP (GPL-3.0): circuit models of the Tube Screamer, RAT, Distortion+, ZenDrive, Big Muff,
-  Klon Centaur and King of Tone. Brackets is built on BYOD's RAT circuit.
-- **chowdsp_wdf** (BSD-3-Clause): the wave digital filter library.
-- **Guitarix** (GPL-2.0-or-later): the 12AX7 tube model method and constants, and the BestPlugins Mega Pack 2 IRs
-  by David Fau Casquel.
-- **Neural Amp Modeler Core** by Steven Atkinson (MIT), **Eigen** (MPL-2.0), **JSON for Modern C++** by Niels
-  Lohmann (MIT).
-- **MPC Plugin SDK** by inMusic Brands, Inc. (MIT).
+- **[BYOD](https://github.com/Chowdhury-DSP/BYOD)** by Chowdhury DSP (Jatin Chowdhury), GPL-3.0: circuit models of the
+  Tube Screamer, RAT, Distortion+, ZenDrive, Big Muff, Klon Centaur and King of Tone, the Tube Screamer tone circuit and
+  the Big Muff tone stack. Brackets is built on BYOD's RAT circuit.
+- **[chowdsp_wdf](https://github.com/Chowdhury-DSP/chowdsp_wdf)** by Chowdhury DSP (BSD-3-Clause): the wave digital
+  filter library.
+- **[Guitarix](https://github.com/brummer10/guitarix)** (GPL-2.0-or-later): the 12AX7 tube model method and constants
+  (after Norman Koren's triode model), and the BestPlugins Mega Pack 2 IRs by David Fau Casquel.
+- **[Neural Amp Modeler Core](https://github.com/sdatkinson/NeuralAmpModelerCore)** by Steven Atkinson (MIT),
+  **[Eigen](https://eigen.tuxfamily.org)** (MPL-2.0), **[JSON for Modern C++](https://github.com/nlohmann/json)** by
+  Niels Lohmann (MIT).
+- **[MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)** by inMusic Brands, Inc. (MIT).
+- The **PedalPCB** Parentheses Fuzz build document (schematic and parts list), from which Brackets was modelled.
 - Fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
 
 The details, and what the licences ask of anyone who shares the plugin, are in `LICENSING.md`. The licence texts

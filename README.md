@@ -23,6 +23,32 @@ change the code and share it: everything is open source. See [CONTRIBUTING.md](C
 Downloads are on the [Releases](../../releases) page. Each release zip contains the plugin folder, the install
 instructions, the manual and the complete source code.
 
+## Thanks: the open-source work these plugins stand on
+
+We did not start from nothing. Monolith uses code and sounds from these projects, with thanks to their authors:
+
+- **[BYOD](https://github.com/Chowdhury-DSP/BYOD)** by **Chowdhury DSP** (Jatin Chowdhury), GPL-3.0: the circuit
+  simulations of the Tube Screamer, RAT, Distortion+, ZenDrive, Big Muff, Klon Centaur and King of Tone, the Tube
+  Screamer tone circuit and the Big Muff tone stack. Our Parentheses Fuzz model is built on BYOD's RAT circuit.
+- **[chowdsp_wdf](https://github.com/Chowdhury-DSP/chowdsp_wdf)** by **Chowdhury DSP**, BSD-3-Clause: the wave digital
+  filter library those simulations run on.
+- **[Guitarix](https://github.com/brummer10/guitarix)** (Hermann Meyer, James Warden, Andreas Degert, Pete Shorthose and
+  contributors), GPL-2.0-or-later: the 12AX7 tube model (method and constants, after Norman Koren's triode model) behind
+  Monolith's amps, and the **BestPlugins Mega Pack 2** cabinet impulse responses by **David Fau Casquel** that come with
+  the plugin.
+- **[Neural Amp Modeler Core](https://github.com/sdatkinson/NeuralAmpModelerCore)** by **Steven Atkinson**, MIT: the
+  engine that plays NAM captures.
+- **[Eigen](https://eigen.tuxfamily.org)** (MPL-2.0) and **[JSON for Modern C++](https://github.com/nlohmann/json)** by
+  Niels Lohmann (MIT), used by NAM Core.
+- **[MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)** by inMusic, MIT: the framework and
+  build tools.
+- The **[PedalPCB](https://www.pedalpcb.com)** build document of the Parentheses Fuzz (schematic and parts list), from
+  which we modelled it.
+- The pixel fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
+
+The full list, with the exact files, versions and licences, is in
+[plugins/Monolith/LICENSING.md](plugins/Monolith/LICENSING.md). None of these projects made or endorse our plugins.
+
 ## Installing a plugin
 
 1. You need an MPC standalone on **MPC OS 3.10.1 or later**, with *Preferences → Enhancements (Beta) → Enable
