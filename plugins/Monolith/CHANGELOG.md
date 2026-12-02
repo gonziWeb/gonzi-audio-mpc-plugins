@@ -2,6 +2,12 @@
 
 Newest first. The manual is `README.md`; how the plugin is built is in `DEVELOPING.md`.
 
+## 1.13.0
+
+- **Pages in the MODEL picker**: 16 models a page, with arrows and "page / pages" on the type's name bar when a type
+  has more than 16 models; it opens on the page of the block's model. No type has more than 16 yet, so the arrows do
+  not show today: this lifts the limit for the next models. New parameter 117 Model Page (appended).
+
 ## 1.12.1
 
 - Q-Links fixed on MPCs with four Q-Link knobs (MPC One): the knobs bank by rows now (knobs 1-4, then 5-8). Before,

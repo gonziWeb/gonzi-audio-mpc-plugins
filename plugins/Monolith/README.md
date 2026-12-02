@@ -1,6 +1,6 @@
 # Monolith
 
-**A guitar and bass multi-effect for Akai MPC standalone, by Gonzi Audio.** Version 1.12.1. Free software (GPL-3.0).
+**A guitar and bass multi-effect for Akai MPC standalone, by Gonzi Audio.** Version 1.13.0. Free software (GPL-3.0).
 
 Monolith turns your MPC into a pedalboard and amp rig. It has eight blocks in a row, in signal order, like a
 pedalboard, or a Zoom MS-50G style multi-effect. For each block you choose a **type** (overdrive, fuzz, amp, cabinet,
@@ -103,7 +103,7 @@ model, its type and model names, and a lamp that is lit when the block is on. Th
 |---|---|
 | **EDIT** | Type, Model, On, Level and the knobs this type uses (up to eight) |
 | **TYPE** | All sixteen types as pictures. Touch one to give it to the block |
-| **MODEL** | The models of the block's type, each with its miniature and one line saying what it is. Touch one to load it. NAM and IR blocks have no list: choose their file with the Model field in EDIT |
+| **MODEL** | The models of the block's type, each with its miniature and one line saying what it is, 16 to a page. Touch one to load it. When a type has more than 16 models, arrows and "1/2" appear at the right end of the type's name bar to turn the pages (it opens on the page of the block's model). NAM and IR blocks have no list: choose their file with the Model field in EDIT |
 
 **TUNER** (bezel, always there) turns the whole panel into a tuner. Touch it again to go back.
 
@@ -521,7 +521,6 @@ MPC, keep an eye on the CPU meter when you stack several circuit simulations.
 - **Circuit simulations** cover the drive stages, and the tone circuits of the Tube Screamer, Big Muff and RAT. The
   other tone controls are our own networks. They have not been compared with the real pedals.
 - **Files:** NAM captures and IRs go through a computer and the drive. Nothing is downloaded on the device.
-- **Model lists are full for Mod** (16, the most the model page shows).
 
 ## Troubleshooting
 

@@ -153,6 +153,11 @@ DESC = {
 }
 
 P_SELECTED, P_PICK_TYPE, P_PICK_MODEL = 106, 107, 108   # the selected block and the pickers' relays (1.2)
+# 1.13: the MODEL picker has pages of PAGE_SIZE models, chosen by parameter 117 Model Page (MAX_PAGES steps) with
+# arrows at the right end of the bezel. A type with PAGE_SIZE models or fewer shows no arrows.
+# MONOLITH_PAGE_SIZE overrides PAGE_SIZE, only to try the arrows on today's lists.
+P_PAGE, PAGE_SIZE, MAX_PAGES = 117, int(os.environ.get("MONOLITH_PAGE_SIZE", "16")), 8
+PAGE_BTNS = ((452, 34), (488, 52), (542, 34))             # x, width of: previous, "page / pages", next (on the plate's right end)
 SEL = "Parameter %d" % P_SELECTED                      # which block the RIG page shows: 0..7, 8 = input / output
 
 # ui.json says visibleWhen <one choice>; that choice names the rule, the types that show the control are here.
@@ -698,7 +703,7 @@ def build_skin():
         if names[par(b, P_TYPE)] != "Block %d" % (b + 1) or names[par(b, P_FILE)] != "%d File" % (b + 1) or names[par(b, P_ON)] != "%d On" % (b + 1) \
                 or names[par(b, 11)] != "%d K8" % (b + 1):
             sys.exit("make_skin: the parameter layout changed; update par() / P_* in this script")
-    if (names[P_SELECTED], names[P_PICK_TYPE], names[P_PICK_MODEL]) != ("Selected", "Pick Type", "Pick Model"):
+    if (names[P_SELECTED], names[P_PICK_TYPE], names[P_PICK_MODEL], names[P_PAGE]) != ("Selected", "Pick Type", "Pick Model", "Model Page"):
         sys.exit("make_skin: the pickers' parameters moved; update P_SELECTED / P_PICK_* in this script")
     if (names[P_INLEVEL], names[P_AUTO]) != ("In Level", "Auto Level"):
         sys.exit("make_skin: the meter's parameters moved; update P_INLEVEL / P_AUTO in this script")
@@ -747,6 +752,9 @@ def build_skin():
     for t in range(len(TYPES)):
         T.type_button(t, TYPES[t], True, *TYPE_CELL).save(os.path.join(SKINS, "type_%d_on.png" % t), optimize=True)
         T.type_button(t, TYPES[t], False, *TYPE_CELL).save(os.path.join(SKINS, "type_%d_off.png" % t), optimize=True)
+    for nm, lab in (("prev", "<"), ("next", ">")):
+        T.bezel_button(lab, True, PAGE_BTNS[0][1], TAB_H).save(os.path.join(SKINS, "pg_%s_on.png" % nm), optimize=True)
+        T.bezel_button(lab, False, PAGE_BTNS[0][1], TAB_H).save(os.path.join(SKINS, "pg_%s_off.png" % nm), optimize=True)
     T.model_frame(True, *MODEL_CELL).save(os.path.join(SKINS, "model_on.png"), optimize=True)
     T.model_frame(False, *MODEL_CELL).save(os.path.join(SKINS, "model_off.png"), optimize=True)
     T.meter_strip(METER_W, METER_H, METER_FRAMES).save(os.path.join(SKINS, "meter.png"), optimize=True)
@@ -817,16 +825,33 @@ def build_skin():
         c, r = k % TYPE_COLS, k // TYPE_COLS
         bx, by = px0 + c * (TYPE_CELL[0] + 10), py0 + r * (TYPE_CELL[1] + 6)
         pickers.append(button("type %d" % k, "type_%d_on.png" % k, "type_%d_off.png" % k, k, len(TYPES), pt, (bx, by, TYPE_CELL[0], TYPE_CELL[1]), cond))
+    pg = "Parameter %d" % P_PAGE
     for tt, names in MODELS.items():                     # MODEL: the models of the selected block's type, by name
         cond = [any_block, view(2), TUNER_OFF, "IndexedEnabling/%d/%d/%s" % (tt, len(TYPES), pt)]
-        for i, name in enumerate(names):
-            c, r = i % MODEL_COLS, i // MODEL_COLS
+        pages = min(MAX_PAGES, -(-len(names) // PAGE_SIZE))
+        if pages > 1:                                    # 1.13: page arrows and "page / pages" for this type
+            by = EDIT_Y + 7
+            for p in range(pages):
+                pc = cond + ["IndexedEnabling/%d/%d/%s" % (p, MAX_PAGES, pg)]
+                fname = "pg_%d_%d.png" % (p + 1, pages)
+                T.text_image("%d/%d" % (p + 1, pages), PAGE_BTNS[1][1], TAB_H, "name", (178, 188, 158),
+                             "horizontallyCentred verticallyCentred").save(os.path.join(SKINS, fname), optimize=True)
+                pickers.append(image("page %d.%d" % (tt, p), fname, (PAGE_BTNS[1][0], by, PAGE_BTNS[1][1], TAB_H), pc))
+                if p > 0:
+                    pickers.append(button("page prev %d.%d" % (tt, p), "pg_prev_on.png", "pg_prev_off.png", p - 1, MAX_PAGES, pg,
+                                          (PAGE_BTNS[0][0], by, PAGE_BTNS[0][1], TAB_H), pc))
+                if p < pages - 1:
+                    pickers.append(button("page next %d.%d" % (tt, p), "pg_next_on.png", "pg_next_off.png", p + 1, MAX_PAGES, pg,
+                                          (PAGE_BTNS[2][0], by, PAGE_BTNS[2][1], TAB_H), pc))
+        for i, name in enumerate(names[:pages * PAGE_SIZE]):
+            c, r = (i % PAGE_SIZE) % MODEL_COLS, (i % PAGE_SIZE) // MODEL_COLS
             bx, by = px0 + c * (MODEL_CELL[0] + 6), py0 + r * (MODEL_CELL[1] + 5)
             # 1.5: the name and its line are drawn into the button's images (the MPC showed no fixed text)
             stem = "model_%d_%d" % (tt, i)
             T.model_button(name, DESC.get(name, ""), True, *MODEL_CELL).save(os.path.join(SKINS, stem + "_on.png"), optimize=True)
             T.model_button(name, DESC.get(name, ""), False, *MODEL_CELL).save(os.path.join(SKINS, stem + "_off.png"), optimize=True)
-            pickers.append(button("pick %d.%d" % (tt, i), stem + "_on.png", stem + "_off.png", i, len(names), pm, (bx, by, MODEL_CELL[0], MODEL_CELL[1]), cond))
+            on_page = cond + (["IndexedEnabling/%d/%d/%s" % (i // PAGE_SIZE, MAX_PAGES, pg)] if pages > 1 else [])
+            pickers.append(button("pick %d.%d" % (tt, i), stem + "_on.png", stem + "_off.png", i, len(names), pm, (bx, by, MODEL_CELL[0], MODEL_CELL[1]), on_page))
     for lo, hi in ((0, 4), (8, 8)):                      # types without a list: say where the file is chosen
         pickers.append(text_label("nolist %d" % lo, "This type has no list: choose its file (captures, IRs) with the Model field in EDIT.",
                                   (px0, py0 + 140, RIG_PANEL[2] - RIG_PANEL[0] - 24, 60), T.TXT_NAME, 26,
@@ -929,6 +954,8 @@ def preview(out, shots_wanted):
             n = par(b, P_TYPE if n == P_PICK_TYPE else P_FILE)
         if n == P_TUNER:
             return float(cur["tuner"]), "Tuner", "On" if cur["tuner"] else "Off"
+        if n == P_PAGE:
+            return cur.get("page", 0) / (MAX_PAGES - 1), "Model Page", str(cur.get("page", 0) + 1)
         if n == P_INLEVEL:
             return 42 / 60, "In Level", "-18 dB"
         if n == P_AUTO:

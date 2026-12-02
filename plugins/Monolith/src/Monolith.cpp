@@ -110,6 +110,9 @@ constexpr int kSelected = 106, kPickType = 107, kPickModel = 108;       // 1.2.0
 // 1.12: 109-116 Q1-Q8, relays for the Q-Links: Q-Link n turns knob n of the block shown on the screen (the selected
 // block). Their names follow that block's knob names.
 constexpr int kQ1 = 109, kNumQ = 8;
+// 1.13: 117 Model Page, the page of the MODEL picker (16 models a page). The plugin turns it to the page of the shown
+// block's model when another block, type or model is chosen; the arrows on the screen turn it by hand.
+constexpr int kModelPage = 117, kPageSize = 16, kMaxPages = 8;
 constexpr float kAutoTargetDb = -12.0f;                                 // Auto Level puts the input's peaks here
 inline int slotParam(int slot, int which)
 {
@@ -298,6 +301,9 @@ public:
             qp.automatable = false;                       // a relay: automate the block's own knob instead
             addParam(qp);
         }
+        mpc::Param pg = mpc::choiceParam("model_page", "Model Page", { "1", "2", "3", "4", "5", "6", "7", "8" }, 0);
+        pg.automatable = false;
+        addParam(pg);
         for (int s = 0; s < kSlots; ++s) { type_[s].store(defaultType[s]); model_[s].store(0); }
         // The File and K names change with the block type. Give the strings room now so that a later
         // rename never reallocates while the host may be reading them.
@@ -439,9 +445,23 @@ public:
         if (std::fabs(get(kPickModel) - get(slotParam(s, kFile))) > 1e-4f) set(kPickModel, get(slotParam(s, kFile)));
         for (int q = 0; q < kNumQ; ++q)
             if (std::fabs(get(kQ1 + q) - get(slotParam(s, kK1 + q))) > 1e-5f) set(kQ1 + q, get(slotParam(s, kK1 + q)));
+        showModelPage(s);
         relaying_ = false;
         relayNotify_.store(true);
         qNotify_.store(true);
+    }
+    // 1.13: the MODEL picker shows the page that holds block s's model
+    void showModelPage(int s)
+    {
+        const int t = getInt(slotParam(s, kType));
+        int page = 0;
+        if (hasList(t) && !isFileType(t))
+        {
+            const int count = listCount(t);
+            const int i = count > 1 ? (int)std::lround(get(slotParam(s, kFile)) * (float)(count - 1)) : 0;
+            page = std::min(kMaxPages - 1, i / kPageSize);
+        }
+        if (getInt(kModelPage) != page) set(kModelPage, (float)page);
     }
     // 1.12: Q-Link n -> knob n of the selected block (nothing for an unused knob, or when In / Out is shown)
     void qlinkChanged(int q, float plain)
@@ -1051,7 +1071,7 @@ private:
                     { sl.cabOther = buildCab(wantCab); sl.cabKey = wantCab; sl.cabState.store(1, std::memory_order_release); }
                 }
             }
-            if (relayNotify_.exchange(false)) { notifyHostParameterChanged(kPickType); notifyHostParameterChanged(kPickModel); }
+            if (relayNotify_.exchange(false)) { notifyHostParameterChanged(kPickType); notifyHostParameterChanged(kPickModel); notifyHostParameterChanged(kModelPage); }
             if (qNotify_.exchange(false)) for (int q = 0; q < kNumQ; ++q) notifyHostParameterChanged(kQ1 + q);
             const unsigned tmask = typeNotify_.exchange(0);
             for (int s = 0; s < kSlots; ++s) if (tmask & (1u << s)) notifyHostParameterChanged(slotParam(s, kType));
