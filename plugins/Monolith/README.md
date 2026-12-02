@@ -246,7 +246,7 @@ react to your picking and to the guitar's volume knob like the original, and cos
 | Plus Dist | MXR Distortion+ (circuit) | germanium diodes |
 | Swede Chainsaw | Boss HM-2 Heavy Metal, everything up | buzzsaw death-metal tone |
 | Gold Coast | EarthQuaker Devices Acapulco Gold (circuit, our own model) | two LM386 chips |
-| Brackets | PedalPCB Parentheses Fuzz (circuit, our own model) | octave + RAT + boost |
+| Brackets | Parentheses Fuzz (circuit, our own model) | octave + RAT + boost |
 
 **Gold Coast** is two LM386 amplifier chips in series (gain 200, a 68k / 4.7 nF low-pass, gain 20). The pedal itself
 only has a volume knob, so the knobs are: **Gain** = the guitar's volume into the pedal, **Tone** = the value of C4
@@ -559,7 +559,6 @@ Monolith stands on the work of others, with thanks:
   **[Eigen](https://eigen.tuxfamily.org)** (MPL-2.0), **[JSON for Modern C++](https://github.com/nlohmann/json)** by
   Niels Lohmann (MIT).
 - **[MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)** by inMusic Brands, Inc. (MIT).
-- The **PedalPCB** Parentheses Fuzz build document (schematic and parts list), from which Brackets was modelled.
 - Fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
 
 The details, and what the licences ask of anyone who shares the plugin, are in `LICENSING.md`. The licence texts

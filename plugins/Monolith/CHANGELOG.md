@@ -90,7 +90,7 @@ Newest first. The manual is `README.md`; how the plugin is built is in `DEVELOPI
 
 ## 1.9
 
-- **New Dist model: Brackets**, the PedalPCB Parentheses Fuzz (octave-up fuzz, RAT-style distortion and a boost in
+- **New Dist model: Brackets**, the Parentheses Fuzz (octave-up fuzz, RAT-style distortion and a boost in
   one box), modelled from its schematic and parts list. Signal path: octave-up rectifier (2N5089 gain stage,
   2N5087 phase splitter, germanium diodes) blended with the dry signal by the Octave knob, then the RAT section
   (LM308 stage, our copy of BYOD's circuit simulation with a switchable clipping root), the Filter, the Amplitude,

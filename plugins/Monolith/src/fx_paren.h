@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// fx_paren.h - Monolith 1.9: "Brackets", a model of the PedalPCB Parentheses Fuzz (2020 edition), itself a build of
+// fx_paren.h - Monolith 1.9: "Brackets", a model of the Parentheses Fuzz (2020 edition), itself a build of
 // the EarthQuaker Devices x Sunn O))) Life Pedal: an octave-up fuzz, a RAT-style LM308 distortion, a MOSFET boost.
-// Made from the PedalPCB build document's schematic and parts list (sent by the user). Gonzi Audio.
+// Made from a published schematic and parts list (sent by the user). Gonzi Audio.
 // The distortion stage reuses BYOD's RAT wave digital filter (byod/MouseDriveWDF.h, GPL-3.0, Chowdhury DSP): the
 // Parentheses has the same parts there (C8 22n, R16 1M, R17 1k, C10 1n, R21 47R + C13 2u2, R20 560R + C9 4u7,
 // distortion pot with C14 100p, C16 4u7 + R22 1k into the diodes). The rest is ours.

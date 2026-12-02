@@ -42,8 +42,6 @@ We did not start from nothing. Monolith uses code and sounds from these projects
   Niels Lohmann (MIT), used by NAM Core.
 - **[MPC Plugin SDK](https://github.com/inmusic-software/mpc-plugin-builder-sdk)** by inMusic, MIT: the framework and
   build tools.
-- The **[PedalPCB](https://www.pedalpcb.com)** build document of the Parentheses Fuzz (schematic and parts list), from
-  which we modelled it.
 - The pixel fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
 
 The full list, with the exact files, versions and licences, is in
