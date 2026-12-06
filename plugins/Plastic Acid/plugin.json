@@ -1,0 +1,17 @@
+{
+  "name": "Plastic Acid",
+  "manufacturer": "Gonzi Audio",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "G37u",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/plastic-acid-arm32.so",
+  "file64": "VST/plastic-acid-arm64.so",
+  "description": "Acid bass line synth with its own 16-step sequencer (8 patterns, note / tie / rest grid, accent, slide), an Open303 diode-ladder engine (via X0X) with analog saturation, Rodent / Orange circuit-modelled pedals, a random line generator, an oscilloscope and a tempo ping-pong delay. See-through plastic skin in five colours.",
+  "author": "Gonzi Audio",
+  "url": "https://github.com/gonziWeb/gonzi-audio-mpc-plugins",
+  "license": "GPL-3.0-only"
+}

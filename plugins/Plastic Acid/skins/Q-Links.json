@@ -1,0 +1,53 @@
+{
+    "version": 4,
+    "info": {
+        "version": 1,
+        "type": "CompleteDescription"
+    },
+    "Screen Mode Q-Links": {
+        "version": 4,
+        "map": [
+            {
+                "Tab": 1,
+                "SubTab": 1,
+                "Bank Direction": "Row",
+                "Q-Links": {
+                    "Q-Link 1": 274,
+                    "Q-Link 2": 275,
+                    "Q-Link 3": 276,
+                    "Q-Link 4": 277,
+                    "Q-Link 5": 278,
+                    "Q-Link 6": 279,
+                    "Q-Link 7": 280,
+                    "Q-Link 8": 281,
+                    "Q-Link 9": 282,
+                    "Q-Link 10": 283,
+                    "Q-Link 11": 284,
+                    "Q-Link 12": 285,
+                    "Q-Link 13": 286,
+                    "Q-Link 14": 287,
+                    "Q-Link 15": 288,
+                    "Q-Link 16": 289
+                }
+            }
+        ]
+    },
+    "Program Mode Q-Links": {
+        "Q-Link 1": 274,
+        "Q-Link 2": 275,
+        "Q-Link 3": 276,
+        "Q-Link 4": 277,
+        "Q-Link 5": 278,
+        "Q-Link 6": 279,
+        "Q-Link 7": 280,
+        "Q-Link 8": 281,
+        "Q-Link 9": 282,
+        "Q-Link 10": 283,
+        "Q-Link 11": 284,
+        "Q-Link 12": 285,
+        "Q-Link 13": 286,
+        "Q-Link 14": 287,
+        "Q-Link 15": 288,
+        "Q-Link 16": 289
+    }
+}

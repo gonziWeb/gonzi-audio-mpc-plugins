@@ -1,0 +1,278 @@
+{
+  "kit": {
+    "theme": "mono",
+    "accent": "ff5aff82"
+  },
+  "pages": [
+    {
+      "name": "ACID",
+      "controls": [
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Cutoff",
+          "widget": "knob"
+        },
+        {
+          "param": "Reso",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Mod",
+          "widget": "knob"
+        },
+        {
+          "param": "Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Accent",
+          "widget": "knob"
+        },
+        {
+          "param": "Acc Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Slide",
+          "widget": "knob"
+        },
+        {
+          "param": "Wave",
+          "widget": "switch"
+        },
+        {
+          "param": "Drive",
+          "widget": "knob"
+        },
+        {
+          "param": "Drive Type",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "Dist Tone",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Dist Mix",
+          "widget": "knob"
+        }
+      ]
+    },
+    {
+      "name": "TONE",
+      "controls": [
+        {
+          "param": "Blend",
+          "widget": "knob"
+        },
+        {
+          "param": "Pulse W",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub",
+          "widget": "knob"
+        },
+        {
+          "param": "Sub Oct",
+          "widget": "switch"
+        },
+        {
+          "param": "Noise",
+          "widget": "knob"
+        },
+        {
+          "param": "Cut Shift",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Key Track",
+          "widget": "knob"
+        },
+        {
+          "param": "Filter FM",
+          "widget": "knob"
+        },
+        {
+          "param": "Low Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "Env Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Acc Sweep",
+          "widget": "knob"
+        },
+        {
+          "param": "Amp Attack",
+          "widget": "knob"
+        },
+        {
+          "param": "Amp Decay",
+          "widget": "knob"
+        },
+        {
+          "param": "Release",
+          "widget": "knob"
+        },
+        {
+          "param": "Auto Gain",
+          "widget": "switch"
+        },
+        {
+          "param": "Master",
+          "widget": "fader"
+        }
+      ]
+    },
+    {
+      "name": "MOD",
+      "controls": [
+        {
+          "param": "LFO Shape",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO Sync",
+          "widget": "switch"
+        },
+        {
+          "param": "LFO Rate",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO Div",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "LFO>Cut",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>Pitch",
+          "widget": "knob"
+        },
+        {
+          "param": "LFO>PW",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Delay Mix",
+          "widget": "knob"
+        },
+        {
+          "param": "Delay Time",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "Delay Fdbk",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Tune",
+          "widget": "knob",
+          "polarity": "bipolar"
+        },
+        {
+          "param": "Octave",
+          "widget": "knob",
+          "polarity": "bipolar"
+        }
+      ]
+    },
+    {
+      "name": "LINE",
+      "controls": [
+        {
+          "param": "Seq",
+          "widget": "switch"
+        },
+        {
+          "param": "Analog",
+          "widget": "knob"
+        },
+        {
+          "param": "Swing",
+          "widget": "knob"
+        },
+        {
+          "param": "Rate",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "Density",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Accent",
+          "widget": "knob"
+        },
+        {
+          "param": "Seq Slide",
+          "widget": "knob"
+        },
+        {
+          "param": "Gate",
+          "widget": "knob"
+        },
+        {
+          "param": "Root",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "Scale",
+          "widget": "slider",
+          "overlay": "menu"
+        },
+        {
+          "param": "Base Oct",
+          "widget": "knob"
+        },
+        {
+          "param": "Oct Range",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "widget": "empty"
+        },
+        {
+          "param": "Acc Vel",
+          "widget": "knob"
+        },
+        {
+          "widget": "empty"
+        }
+      ]
+    }
+  ]
+}
