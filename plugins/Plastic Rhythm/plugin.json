@@ -1,0 +1,17 @@
+{
+  "name": "Plastic Rhythm",
+  "manufacturer": "Gonzi Audio",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "GVUx",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Drums",
+  "file32": "VST/plastic-rhythm-arm32.so",
+  "file64": "VST/plastic-rhythm-arm64.so",
+  "description": "An 808 and a 909 in one drum machine: X0X's circuit-modelled TR-808 and TR-909 engines (8W8 / 9W9), 11 drums that can each use either machine, the whole 16-step pattern on screen as lit keys (accent row, mutes, step light, 8 patterns, copy / paste, follows the MPC tempo), a TR-style step-edit row, per-step ratchets, a distortion pedal (RAT / DS-1 style circuit models) on the whole kit and a techno kick rumble.",
+  "author": "Gonzi Audio",
+  "url": "https://github.com/gonziWeb/gonzi-audio-mpc-plugins",
+  "license": "GPL-3.0-only"
+}

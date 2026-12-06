@@ -1,2 +1,3 @@
-[ { "id": "monolith", "version": "1.13.0", "device": "MPC One", "firmware": "3.10.1", "date": "2026-12-02" },
+[ { "id": "plastic-rhythm", "version": "1.0.0", "device": "MPC One", "firmware": "3.10.1", "date": "2026-12-06" },
+  { "id": "monolith", "version": "1.13.0", "device": "MPC One", "firmware": "3.10.1", "date": "2026-12-02" },
   { "id": "monolith", "version": "1.12.1", "device": "MPC One", "firmware": "3.10.1", "date": "2026-12-02" } ]

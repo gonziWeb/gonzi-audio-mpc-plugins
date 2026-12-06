@@ -1,0 +1,142 @@
+{
+ "kit": "amber",
+ "pages": [
+  {
+   "name": "SEQUENCE",
+   "controls": [
+    {
+     "param": "Pattern",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Swing",
+     "widget": "knob"
+    },
+    {
+     "param": "Steps",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Master",
+     "widget": "knob"
+    },
+    {
+     "param": "Seq",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Rate",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Pad Map",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty",
+    "empty"
+   ]
+  },
+  {
+   "name": "SOUNDS",
+   "controls": [
+    {
+     "param": "BD Level",
+     "widget": "fader"
+    },
+    {
+     "param": "SD Level",
+     "widget": "fader"
+    },
+    {
+     "param": "LT Level",
+     "widget": "fader"
+    },
+    {
+     "param": "MT Level",
+     "widget": "fader"
+    },
+    {
+     "param": "HT Level",
+     "widget": "fader"
+    },
+    {
+     "param": "RS Level",
+     "widget": "fader"
+    },
+    {
+     "param": "CP Level",
+     "widget": "fader"
+    },
+    {
+     "param": "CH Level",
+     "widget": "fader"
+    },
+    {
+     "param": "OH Level",
+     "widget": "fader"
+    },
+    {
+     "param": "CY Level",
+     "widget": "fader"
+    },
+    {
+     "param": "PC Level",
+     "widget": "fader"
+    },
+    {
+     "param": "Master",
+     "widget": "knob"
+    },
+    {
+     "param": "Accent",
+     "widget": "knob"
+    },
+    {
+     "param": "Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Drive Type",
+     "widget": "slider",
+     "overlay": "menu"
+    },
+    {
+     "param": "Width",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "FX",
+   "controls": [
+    {
+     "param": "Rumble",
+     "widget": "knob"
+    },
+    {
+     "param": "Rumble Len",
+     "widget": "knob"
+    },
+    {
+     "param": "Rumble Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Rumble Duck",
+     "widget": "knob"
+    }
+   ]
+  }
+ ]
+}

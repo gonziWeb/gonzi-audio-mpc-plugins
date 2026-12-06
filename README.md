@@ -19,13 +19,21 @@ change the code and share it: everything is open source. See [CONTRIBUTING.md](C
 | Plugin | Kind | What it is | Licence | Docs |
 |---|---|---|---|---|
 | **Monolith** | effect | Guitar and bass multi-effect: 8 blocks, 103 models (10 circuit simulations), NAM captures, IRs, tuner | GPL-3.0-or-later | [manual](plugins/Monolith/README.md) |
+| **Plastic Rhythm** | instrument | 808 + 909 drum machine: circuit-modelled engines, the whole 16-step grid on screen, step edit, ratchets, distortion pedal, techno kick rumble | GPL-3.0-only | [manual](plugins/Plastic%20Rhythm/README.md) |
 
 Downloads are on the [Releases](../../releases) page. Each release zip contains the plugin folder, the install
 instructions, the manual and the complete source code.
 
 ## Thanks: the open-source work these plugins stand on
 
-We did not start from nothing. Monolith uses code and sounds from these projects, with thanks to their authors:
+We did not start from nothing. Our plugins use code and sounds from these projects, with thanks to their authors:
+
+- **[X0X](https://github.com/charlesvestal/fm1-x0x)** by **Charles Vestal** and contributors, GPL-3.0: the 808 and 909
+  engines of Plastic Rhythm, ported from **[8W8](https://github.com/athousanddetails/schwung-8W8)** (athousanddetails
+  and Gustavo Lima) and **[9W9](https://github.com/athousanddetails/schwung-9W9)** (athousanddetails), itself after
+  **[ER-99](https://github.com/matthewcieplak/er-99)** by **Matthew Cieplak** (also the 909's cymbal recordings); with
+  speed-ups after [Optimist](https://github.com/w0ts/optimist) (henri / hdavid). The 808 models follow the papers of
+  Kurt James Werner, Jonathan S. Abel and Julius O. Smith.
 
 - **[BYOD](https://github.com/Chowdhury-DSP/BYOD)** by **Chowdhury DSP** (Jatin Chowdhury), GPL-3.0: the circuit
   simulations of the Tube Screamer, RAT, Distortion+, ZenDrive, Big Muff, Klon Centaur and King of Tone, the Tube
@@ -44,8 +52,10 @@ We did not start from nothing. Monolith uses code and sounds from these projects
   build tools.
 - The pixel fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
 
-The full list, with the exact files, versions and licences, is in
-[plugins/Monolith/LICENSING.md](plugins/Monolith/LICENSING.md). None of these projects made or endorse our plugins.
+Plastic Rhythm's pedal reuses Monolith's BYOD-based RAT circuit. The full lists, with the exact files, versions and
+licences, are in [plugins/Monolith/LICENSING.md](plugins/Monolith/LICENSING.md) and
+[plugins/Plastic Rhythm/LICENSING.md](plugins/Plastic%20Rhythm/LICENSING.md). None of these projects made or endorse
+our plugins.
 
 ## Installing a plugin
 
@@ -64,6 +74,8 @@ This repository carries the parts of the MPC Plugin SDK needed to build (`framew
 python3 tools/build.py plugins/Monolith
 .sdk-tools/host_sim plugins/Monolith/build/native/monolith.so test --wav plugins/Monolith/build/test.wav
 python3 tools/package.py plugins/Monolith
+
+python3 tools/build.py "plugins/Plastic Rhythm"
 ```
 
 The build fetches its compiler (zig) on first run. See each plugin's `DEVELOPING.md`.
@@ -72,4 +84,5 @@ The build fetches its compiler (zig) on first run. See each plugin's `DEVELOPING
 
 Each plugin has its own licence and credits (`plugins/<Name>/LICENSE`, `plugins/<Name>/LICENSING.md`). The SDK
 parts are MIT, (c) inMusic Brands, Inc. "MPC" and "Akai Professional" are trademarks of inMusic Brands, Inc.; these
-plugins are not made or endorsed by inMusic.
+plugins are not made or endorsed by inMusic. TR-808 and TR-909 are names of Roland Corporation, used only to say what
+Plastic Rhythm's engines model; Roland does not make or endorse it.
