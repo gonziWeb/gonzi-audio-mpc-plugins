@@ -410,6 +410,13 @@ On the drive, open `VST2 Plugins/Gonzi Audio - VST - Monolith/Content/` and copy
   `IR/Pack BestPlugins/`. They are named by tone from darkest to brightest (`BP Dark 1` ... `BP Fizz 1`), and
   `CREDITS.txt` there says which amp each was captured with. There is also an example A2 capture,
   `NAM/Example A2.nam`.
+- **Where the included files come from, and their licences:**
+
+  | Files | Origin | Licence |
+  |---|---|---|
+  | `IR/Gonzi 112 Open.wav`, `IR/Gonzi 412 Bright.wav`, `IR/Gonzi 412 Dark.wav` | Gonzi Audio's own. Synthetic: computed by `tools/make_irs.py`, with no recording and no one else's IR involved | MIT, (c) 2026 Gonzi Audio |
+  | `IR/Pack BestPlugins/BP *.wav` (all 20, including `BP Bright 1`, `2` and `3`) | Not ours: the BestPlugins Mega Pack 2 by David Fau Casquel, from [Guitarix](https://github.com/brummer10/guitarix) (`trunk/IR/BestPlugins_Amps`). Renamed, audio unchanged | GPL-2.0-or-later, (c) 2013 David Fau Casquel |
+  | `NAM/Example A2.nam` | `example_models/A2.nam` of Neural Amp Modeler Core | MIT, (c) 2023 Steven Atkinson |
 - Free IRs whose licence allows sharing are also available on **Soundwoofer**. Each capture and IR pack has its own
   licence.
 
