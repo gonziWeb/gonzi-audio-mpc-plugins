@@ -57,6 +57,10 @@ We did not start from nothing. Our plugins use code and sounds from these projec
   build tools.
 - The pixel fonts **Silkscreen** and **Pixelify Sans** (SIL OFL 1.1), used to draw the skin.
 
+Monolith's bundled impulse responses: the three `Gonzi *.wav` files are our own IRs (synthetic, no recording, MIT).
+The twenty `BP *.wav` files are the BestPlugins Mega Pack 2 credited above (GPL-2.0-or-later), not ours. Details in
+[Monolith's manual](plugins/Monolith/README.md).
+
 Plastic Acid's and Plastic Rhythm's pedals reuse Monolith's BYOD-based RAT circuit. The full lists, with the exact
 files, versions and licences, are in [plugins/Monolith/LICENSING.md](plugins/Monolith/LICENSING.md),
 [plugins/Plastic Acid/LICENSING.md](plugins/Plastic%20Acid/LICENSING.md) and
